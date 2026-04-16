@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PBakes – Cakes & Sweet Treats</title>
+  <meta name="description"
+    content="PBakes – handcrafted cupcakes and sweet treats made with love. Order yours by DMing us on Instagram @pba.kes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <img src="images/logo.png" alt="PBakes Logo" />
+    </a>
+    <button class="burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#specialties">Specialties</a></li>
+      <li><a href="#order" class="nav-cta">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Handmade with love ✨</p>
+      <h1>Every Bite Tells a Story</h1>
+      <p class="hero-sub">Custom cupcakes & sweet treats crafted fresh to order. From floral rosettes to themed
+        celebrations, made just for you.</p>
+      <div class="hero-actions">
+        <a href="#order" class="btn btn-primary">Place an Order</a>
+        <a href="#gallery" class="btn btn-ghost">See My Work</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="images/photo1.jpg" alt="PBakes cupcake display" class="hero-main-img" />
+        <div class="hero-badge">
+          <span class="badge-icon">🎂</span>
+          <div>
+            <strong>Custom Orders</strong>
+            <span>Available Now</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-inner">
+      <div class="about-img-wrap">
+        <img src="images/photo5.jpg" alt="PBakes creations" />
+        <div class="about-tag">Est. from passion 💚</div>
+      </div>
+      <div class="about-text">
+        <p class="section-eyebrow">The Baker Behind PBakes</p>
+        <h2>Hi, I'm Phillip and baking is my passion.</h2>
+        <p>At 18, I turned a love of decorating into something real. Every cupcake that leaves my kitchen is piped,
+          decorated, and packaged by hand, because I believe the details matter as much as the flavour.</p>
+        <p>From Mother's Day rosettes to themed birthday boxes, I make cupcakes for every occasion. No two orders are
+          ever the same.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Handmade</span>
+          </div>
+          <div class="stat">
+            <strong>Custom</strong>
+            <span>Every Order</span>
+          </div>
+          <div class="stat">
+            <strong>🤍</strong>
+            <span>Made with love</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="section-header">
+      <p class="section-eyebrow">The Portfolio</p>
+      <h2>My Creations</h2>
+      <p class="section-sub">Every box is a little work of art. Swipe through my recent orders.</p>
+    </div>
+    <div class="gallery-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="floral">Floral</button>
+      <button class="filter-btn" data-filter="themed">Themed</button>
+      <button class="filter-btn" data-filter="occasion">Occasions</button>
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      <div class="gallery-item" data-cat="occasion" tabindex="0">
+        <img src="images/photo1.jpg" alt="Mother's Day cupcakes with rose toppers" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Mother's Day Box 💐</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="floral" tabindex="0">
+        <img src="images/photo2.jpg" alt="Floral rosette cupcakes on tiered stand" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Floral Rosettes 🌸</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="floral" tabindex="0">
+        <img src="images/photo3.jpg" alt="Red rose cupcakes with pearl sprinkles" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Valentine Roses 🌹</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="themed" tabindex="0">
+        <img src="images/photo4.jpg" alt="Spiderman themed cupcakes" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Spider-Man Themed 🕷️</span>
+        </div>
+      </div>
+      <div class="gallery-item" data-cat="occasion" tabindex="0">
+        <img src="images/photo5.jpg" alt="Baby shower teal and gold cupcakes" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-label">Baby Shower Box 👶</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+      <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous">&#8249;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="" />
+        <p id="lightbox-caption"></p>
+      </div>
+      <button class="lightbox-next" id="lightbox-next" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="lightbox-overlay" id="lightbox-overlay"></div>
+  </section>
+
+  <!-- SPECIALTIES -->
+  <section id="specialties">
+    <div class="section-header">
+      <p class="section-eyebrow">What I Make</p>
+      <h2>Specialties</h2>
+      <p class="section-sub">Custom cupcakes tailored to your occasion, theme, and taste.</p>
+    </div>
+    <div class="specialties-grid">
+      <div class="specialty-card">
+        <div class="specialty-icon">🌸</div>
+        <h3>Floral & Rosette</h3>
+        <p>Elegant piped designs: roses, petals, and layered blooms in any colour palette you choose.</p>
+      </div>
+      <div class="specialty-card">
+        <div class="specialty-icon">🎂</div>
+        <h3>Themed Cupcakes</h3>
+        <p>From superheroes to baby showers: custom photographic toppers, edible prints, and themed frosting.</p>
+      </div>
+      <div class="specialty-card">
+        <div class="specialty-icon">💝</div>
+        <h3>Occasion Boxes</h3>
+        <p>Birthdays, anniversaries, gender reveals: beautifully boxed sets that make the perfect gift.</p>
+      </div>
+      <div class="specialty-card">
+        <div class="specialty-icon">🎨</div>
+        <h3>Fully Custom</h3>
+        <p>Have a vision? Bring it. I'll work with you to design something completely unique from scratch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER CTA -->
+  <section id="order">
+    <div class="order-blob order-blob-1"></div>
+    <div class="order-blob order-blob-2"></div>
+    <div class="order-inner">
+      <div class="order-content">
+        <p class="section-eyebrow">Ready to treat yourself?</p>
+        <h2>Place Your Order</h2>
+        <p>All orders are taken through Instagram. Slide into my DMs, tell me about your occasion, flavour preferences,
+          and desired quantity, and I'll get back to you with availability and pricing.</p>
+        <div class="order-note">
+          <span class="note-icon">📸</span>
+          <span>Feel free to send reference photos. The more detail, the better!</span>
+        </div>
+        <a href="https://www.instagram.com/pba.kes/" target="_blank" rel="noopener noreferrer" id="ig-order-btn"
+          class="btn btn-primary btn-ig">
+          <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          DM @pba.kes on Instagram
+        </a>
+      </div>
+      <div class="order-visual">
+        <div class="ig-card">
+          <div class="ig-card-header">
+            <div class="ig-avatar">
+              <img src="images/logo.png" alt="PBakes Instagram" />
+            </div>
+            <div class="ig-handle-info">
+              <strong>pba.kes</strong>
+              <span>PBakes 🎂 Cakes & Sweet Treats</span>
+            </div>
+          </div>
+          <div class="ig-card-photos">
+            <img src="images/photo1.jpg" alt="" />
+            <img src="images/photo3.jpg" alt="" />
+            <img src="images/photo5.jpg" alt="" />
+          </div>
+          <div class="ig-card-footer">
+            <p class="ig-cta-text">👉 Send a DM to order your custom cupcakes!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="images/logo.png" alt="PBakes" />
+        <p>Handcrafted cupcakes & sweet treats, made fresh to order.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#specialties">Specialties</a>
+        <a href="#order">Order</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/pba.kes/" target="_blank" rel="noopener noreferrer" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          @pba.kes
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PBakes. All rights reserved. Made with 💚</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
